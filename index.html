@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Til dig, med kærlighed</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='24' font-size='24'%3E%E2%9D%A4%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+
+  <main class="scene">
+    <div class="card" id="card">
+
+      <div class="card-front" id="cardFront" role="button" tabindex="0" aria-label="Tryk for at åbne din gave">
+        <div class="card-front-inner">
+          <span class="seal">❤</span>
+          <h1>Til dig</h1>
+          <p class="hint">tryk for at åbne</p>
+        </div>
+      </div>
+
+      <div class="card-inside">
+
+        <section class="page page-message active" id="pageMessage">
+          <p class="eyebrow">🎓 Stort tillykke</p>
+          <h2>Tillykke med din bachelor!</h2>
+          <p class="message">
+            Jeg elsker dig, og jeg er så utrolig stolt af dig.<br>
+            Du er den sejeste jeg kender.
+          </p>
+          <div class="divider">❀</div>
+          <span class="continue-btn" id="continueBtn" role="button" tabindex="0">
+            Fortsæt <span class="arrow">→</span>
+          </span>
+        </section>
+
+        <section class="page page-gift" id="pageGift">
+          <span class="back-btn" id="backBtn" role="button" tabindex="0">← tilbage</span>
+          <p class="eyebrow">Og som en lille fejring af dig...</p>
+
+          <div class="gift-card">
+            <div class="gift-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 10c0 4-3 5-3 10s3 6 3 10c0 3-2 4-2 7 0 5 6 9 10 9s10-4 10-9c0-3-2-4-2-7 0-4 3-6 3-10s-3-6-3-10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M22 10c0-3.3 4.5-6 10-6s10 2.7 10 6-4.5 6-10 6-10-2.7-10-6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                <path d="M21 22c2 1.2 6.4 2 11 2s9-.8 11-2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <p class="gift-card-label">Gavekort</p>
+            <h3>En keramik-oplevelse hos Yonobi</h3>
+            <p class="gift-card-desc">
+              Vi skal skabe noget smukt sammen — bare os to, noget ler og en hel masse kærlighed.
+            </p>
+            <div class="gift-card-footer">
+              <div>
+                <span class="footer-label">Til</span>
+                <span class="footer-value">Min utrolig seje kæreste</span>
+              </div>
+              <div>
+                <span class="footer-label">Dato</span>
+                <span class="footer-value">Vi finder snart et tidspunkt sammen</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="signoff">Glæder mig vildt til at lave det her med dig. ❤</p>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
