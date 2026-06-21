@@ -306,14 +306,6 @@ body {
   font-weight: 500;
 }
 
-.signoff {
-  margin-top: 1.5rem;
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 1.05rem;
-  color: var(--ink);
-}
-
 @media (max-width: 420px) {
   .card-front h1 {
     font-size: 2rem;
